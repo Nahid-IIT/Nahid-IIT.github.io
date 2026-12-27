@@ -1,0 +1,13 @@
+Excluded from public package:
+Artificial Inteliginece/Lectures/Explainable AI
+Artificial Inteliginece/Lectures/Fuzzy Logic/nst-fellowship_grant_Ongikarnama.pdf
+Artificial Inteliginece/Lectures/New Microsoft Word Document.docx
+Artificial Inteliginece/Lectures/~$ents in AI.docx
+Artificial Inteliginece/Lectures/~$Environemnt.pptx
+Artificial Inteliginece/Lectures/~$troduction of AI.docx
+Artificial Inteliginece/Lectures/~WRL3253.tmp
+Artificial Inteliginece/Resources/Artificial Intelligence A Modern Approach by  Stuart Russecll.pdf
+Artificial Inteliginece/Resources/Demo.docx
+Artificial Inteliginece/Resources/Machine-Learning-Systems.pdf
+Artificial Inteliginece/Resources/Research_Methodology.pdf
+Review all included files for redistribution rights and sensitive information before pushing to GitHub.

@@ -1,0 +1,1 @@
+Report security concerns privately to nahidulislam.iit@gmail.com. Never commit secrets or private documents. Review repository history for sensitive files. Enable GitHub secret scanning and push protection if available.
